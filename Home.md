@@ -29,15 +29,15 @@ ssh|TCP||2200||22
 
 3. Instalasi LAMP (Linux Apache MySQL PHP)
 
-> # akses vm dari host
-> ssh student@localhost -p 2200
+`# akses vm dari host
+ssh student@localhost -p 2200
 
-> # instal apache, mysql, php
-> sudo apt update
-> sudo apt upgrade
-> sudo apt install apache2 php mysql-server
-> sudo apt install php-mysql php-gd php-mbstring php-xml php-curl
-> sudo service apache2 restart
+# instal apache, mysql, php
+sudo apt update
+sudo apt upgrade
+sudo apt install apache2 php mysql-server
+sudo apt install php-mysql php-gd php-mbstring php-xml php-curl
+sudo service apache2 restart`
 
 ## Instalasi Elevator Saga
 1. Clone Elevator Saga dari [repositori githubnya](https://github.com/magwo/elevatorsaga)
@@ -58,7 +58,9 @@ Your code is automatically saved in your local storage, so don't worry - it does
 
 # Referensi
 https://github.com/magwo/elevatorsaga
+
 https://github.com/auriza/komdat-lab/blob/master/p01.md
+
 https://play.elevatorsaga.com/documentation.html
 
 
