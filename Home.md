@@ -1,5 +1,5 @@
 # Elevator Saga
-
+![](https://github.com/Clockee/KOMDAT---Elevator-Saga/blob/master/gambar.PNG)
 # Sekilas Tentang
 Elevator saga adalah sebuah permainan berbasis web yang menggunakan algoritma/programing untuk menyelesaikan permainannya. Pemain diminta untuk membantu memecahkan permasalahan elevator dengan membuat program pada _JavaScript_ yang digunakan oleh pemain untuk memprogram pergerakan elevator. Tujuan permainan ini adalah untuk memindahkan orang dengan elevator se-optimal mungkin.
 
@@ -14,8 +14,7 @@ requirement yang dibutuhkan:
 * php
 
 # Konfigurasi
-* dapat membuat program penyelesaian elevator dalam JavaScript
-
+* Dapat membuat program penyelesaian elevator dalam JavaScript
 
 # Otomatisasi
 ## Instalasi Web Server Virtual
@@ -45,18 +44,23 @@ sudo service apache2 restart
 1. Clone Elevator Saga dari [repositori githubnya](https://github.com/magwo/elevatorsaga)
 2. Copy data yang sudah di_clone_ ke  /var/www/html
 
-# Cara Main
-* Masukkan kode program dalam input window yang berada di dalam laman permainan, kemudian tekan tombol Apply untuk memulai permainan
-* Pemain dapat
+# Cara Bermain
+* Masukkan kode program dalam input window yang berada di dalam laman permainan, kemudian tekan tombol _Apply_ untuk memulai permainan
+* Pemain dapat mengatuk kecepatan permainan dengan menekan tombol + dan -
+* Jika terdapat error dalam kode, bisa menggunakan developer tools di browser untuk mencoba dan men-debug terlebih dahulu
+* Jika ingin mengulang semua kodenya, tekan tombol reset
+* Pemain bisa menggunakan text editor favorit, setelah itu menyalinnya ke editor di dalam permainan
+* Kode yang sudah dibuat akan secara otomatis tersimpan di penyimpanan lokal sehingga tidak perlu takut jika tidak sengaja menutup browser
 
-Enter your code in the input window below the game view, and press the Apply button to start the challenge.
-You can increase or decrease the speed of time by pressing the  and  buttons.
-
-If your program contains an error, you can use the developer tools in your web browser to try and debug it. If you want to start over with the code, press the Reset button. This will revert the code to a working but simplistic implementation.
-If you have a favorite text editor, such as Sublime Text, feel free to edit the code there and paste it into the game editor.
-Your code is automatically saved in your local storage, so don't worry - it doesn't disappear if you accidentally close the browser.
+Lebih lengkapnya, cara bermain bisa dilihat [di sini](https://play.elevatorsaga.com/documentation.html)
 
 # Pembahasan
+### Kelebihan
+- Melatih kemampuan membuat kode program dalam JavaScript dengan menyenangkan
+- 
+
+### Kekurangan
+- 
 
 # Referensi
 https://github.com/magwo/elevatorsaga
