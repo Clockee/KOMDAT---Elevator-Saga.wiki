@@ -57,10 +57,9 @@ Lebih lengkapnya, cara bermain bisa dilihat [di sini](https://play.elevatorsaga.
 # Pembahasan
 ### Kelebihan
 - Melatih kemampuan membuat kode program dalam JavaScript dengan menyenangkan
-- 
 
 ### Kekurangan
-- 
+- Tampilan kurang menarik
 
 # Referensi
 https://github.com/magwo/elevatorsaga
