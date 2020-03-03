@@ -1,5 +1,5 @@
 # Elevator Saga
-![](https://github.com/Clockee/KOMDAT---Elevator-Saga/blob/master/gambar.PNG)
+![](https://github.com/Clockee/KOMDAT---Elevator-Saga/blob/master/etc/gambar.PNG)
 # Sekilas Tentang
 Elevator saga adalah sebuah permainan berbasis web yang menggunakan algoritma/programing untuk menyelesaikan permainannya. Pemain diminta untuk membantu memecahkan permasalahan elevator dengan membuat program pada _JavaScript_ yang digunakan oleh pemain untuk memprogram pergerakan elevator. Tujuan permainan ini adalah untuk memindahkan orang dengan elevator se-optimal mungkin.
 
