@@ -23,8 +23,8 @@ requirement yang dibutuhkan:
 
 Name|Protocol|Host IP|Host Port|Guest IP|Guest Port
 -----|-----|-----|-----|-----|-----
-http|TCP||8000||80
-ssh|TCP||2200||22
+http|TCP||8888||80
+ssh|TCP||3000||22
 
 3. Instalasi LAMP (Linux Apache MySQL PHP)
 
